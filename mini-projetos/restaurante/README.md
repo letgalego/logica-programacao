@@ -20,6 +20,7 @@ Compilador g++
 ---
 
 ▶️ Como rodar
+
 Compile o código:
 
 g++ menu_restaurante.cpp -o programa
